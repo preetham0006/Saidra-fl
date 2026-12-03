@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+ 
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+ 
+# Virtual environments
+venv/
+.venv/
+env/
+ 
+# IDE temporary files
+.vscode/
+ 
+# OS files
+.DS_Store
+Thumbs.db
+ 
+# Temporary files
+*.log
+*.tmp

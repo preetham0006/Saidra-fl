@@ -1,0 +1,7 @@
+FEDERATED GLOBAL MODEL EVALUATION
+========================================
+Accuracy: 55.45%
+Precision: 58.03%
+Recall: 55.45%
+Macro F1: 50.98%
+Test samples: 440
